@@ -1,0 +1,19 @@
+crates/fonts/src/fontdb/tests/sysfonts.rs
+  s_4693bcf219787b::t_cea63e13c83848 1222-1311
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "aea0095e602f4448132c6881f66f3ab4c6f568e9",
+  "prompts": {},
+  "sessions": {
+    "s_4693bcf219787b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_4693bcf219787b",
+        "model": "unknown"
+      },
+      "human_author": "myaiplugins <info@myaiplugins.com>"
+    }
+  }
+}
