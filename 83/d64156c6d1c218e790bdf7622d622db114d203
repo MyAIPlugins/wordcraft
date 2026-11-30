@@ -1,0 +1,309 @@
+.github/nightly-signing-policy.json
+  s_a8175f1d6d8554::t_a9e3dee4486fee 7-8,10,86-88,100-108
+.github/workflows/nightly-build.yml
+  s_a8175f1d6d8554::t_4c53c0a89efa33 47,50,131,134,191,194
+.github/workflows/nightly-dispatch.yml
+  s_a8175f1d6d8554::t_a2898825118f16 14,16
+.github/workflows/nightly-sign.yml
+  s_a8175f1d6d8554::t_3a7ed082e6c12b 37,39,43-56
+.github/workflows/nightly.yml
+  s_a8175f1d6d8554::t_6f2b523e7242a5 3,5-6,26,28,36
+.github/workflows/sonarcloud.yml
+  s_a8175f1d6d8554::t_217c8a49e0a400 13
+ATTRIBUTION.md
+  s_a8175f1d6d8554::t_514cf5c5f1bfcf 261
+Cargo.lock
+  s_a8175f1d6d8554::t_0b04316ebdca1f 275,1195,1236,1239,1247,1255,1280,1298,1316,1321,1329,1338,1343,1351,1371,1373-1374,1379-1388,1392,1400,1403,1426,1443,1451,1471,1490,1502,1512,1527,1546,1555,1578,1591,1599,1611,1624,1637,1665,1692,1710,1718,1733,1744,1754,1764,1772,1790,1802,1813,1821-1828,1832,1858,1869,1886,1897,1913,1923,1959,1983,1994,2007,2026,2039,2056,2061,2066,2083,2095,2119,2134,2149,2159,2168,2183,2188,2202,2218,2256,2267,2285,2306,2327,2338,2357,2359,2365,2378,2389,2400,2412,2420,2452,2466,2479,2491,2501,2603-2629,2731,2857,2863-2886,2890,2925,2944,2963,2989,3002,3015,3041,3122,3148,3163,3244-3249,3877,3886,3904,3922,3927,4656,4795,5698,5950-5959,6263,6303-6305,6665,6734,6933,6935,7604,7813,7815,7828,7830,7852,7854,7861,7863,8515,8517,8748,9109,10024,10029,10034,10039
+Cargo.toml
+  s_a8175f1d6d8554::t_3b0c1e8a46eb09 40-43,50-55,88-90,92-109,177-198
+README.md
+  s_a8175f1d6d8554::t_d8336103eb5221 285-286
+ROADMAP.md
+  s_a8175f1d6d8554::t_6f467857891363 157-158,176,989
+apps/wordcraft/Cargo.toml
+  s_a8175f1d6d8554::t_309624d28f26d7 46
+apps/wordcraft/src/build_flavor.rs
+  s_a8175f1d6d8554::t_4216d66dd707d2 2,5,28-31,41-46,48,50-54,56
+apps/wordcraft/src/launch_profile.rs
+  s_a8175f1d6d8554::t_2b46ef00417d5d 1-2,4,6,8-9,11-12,15-21,24-32,34,36-39,41,44,47-50,55,63-69,73,75,77,79,84,86-90,94-105,108,111-113,115,119-120,122,125-127,129,138,140-141,145-148,150-151,155-166
+apps/wordcraft/src/main.rs
+  s_a8175f1d6d8554::t_1d78c5c31a57c0 418,421-423,428-429,431,434-445,451,463,1208,1215-1223
+apps/wordcraft/src/profile_root.rs
+  s_a8175f1d6d8554::t_c5c0e001c54f6e 1-2,12-27,30-41,45-49,51-52,55-63,65-67,71,73-77,79,81-87,89-91,96-100,102-103,106,108-109,112-116,123,127,129,134-147,149-155,158,160-166,169,171-180,184-214
+crates/doc/src/numbering.rs
+  s_a8175f1d6d8554::t_494f4ecda0c303 112-160,373-385,387-391,394,448,470-471,476,482,515,527-528,531,844-911
+crates/doc/src/props/para_props.rs
+  s_a8175f1d6d8554::t_061bfb6e057877 509-513
+crates/doc/src/settings.rs
+  s_a8175f1d6d8554::t_d0a6de177bf8f7 186-192,359-360
+crates/doc/src/table.rs
+  s_a8175f1d6d8554::t_8fed6a3d75b20f 224-234,758-789
+crates/docbin/src/model_bridge.rs
+  s_a8175f1d6d8554::t_c6c6962abdab88 178,206
+crates/docx/src/model_bridge.rs
+  s_a8175f1d6d8554::t_907defe3621fc1 103,110-116,118-131,235-236,238,344,581,609
+crates/docx/tests/it/fixtures.rs
+  s_a8175f1d6d8554::t_5cf3dde5b56476 4784-4800
+crates/docx/tests/it/roundtrip.rs
+  s_a8175f1d6d8554::t_c8f8910b570a61 232
+crates/docx/tests/it/section_metadata_preservation.rs
+  s_a8175f1d6d8554::t_06abd1e387aff7 40
+crates/docx/tests/it/text_boxes.rs
+  s_a8175f1d6d8554::t_85483b721088a4 268-287
+crates/engine/src/cmd/caret.rs
+  s_a8175f1d6d8554::t_d0b32970e25ac2 480
+crates/engine/src/cmd/edit.rs
+  s_a8175f1d6d8554::t_1f9e0f1845b1bf 164,499-501,541-547,564-566,629-630,654-663,666,668-671,810-811,831-832,835
+crates/engine/src/cmd/file.rs
+  s_a8175f1d6d8554::t_35b7fcdf7367c5 23
+crates/engine/src/cmd/find_pattern.rs
+  s_a8175f1d6d8554::t_3732c9598da370 362-375,455-459,533-534,543-552,558-575,586-624
+crates/engine/src/cmd/format.rs
+  s_a8175f1d6d8554::t_8edb9ec4403224 3-4,13,16-50,920-937,940-943,969,991-998,1126-1151
+crates/engine/src/cmd/insert/objects.rs
+  s_a8175f1d6d8554::t_2f11eb280ae42d 40,49-69
+crates/engine/src/cmd/mailings/recipients.rs
+  s_a8175f1d6d8554::t_c081bcb68c79ff 179
+crates/engine/src/cmd/mailings/tests.rs
+  s_a8175f1d6d8554::t_e33db230c1aabe 245-248
+crates/engine/src/cmd/para.rs
+  s_a8175f1d6d8554::t_11076016bb441d 307
+crates/engine/src/cmd/para/format.rs
+  s_a8175f1d6d8554::t_1eba05f5476b9d 147-161
+crates/engine/src/cmd/para/styles.rs
+  s_a8175f1d6d8554::t_f517d62b0384d0 42,45-141
+crates/engine/src/cmd/table/convert.rs
+  s_a8175f1d6d8554::t_f5867a6cabe932 68-72,371-375
+crates/engine/src/cmd/text.rs
+  s_a8175f1d6d8554::t_95fafab6545304 17
+crates/engine/src/cmd/text/autoformat.rs
+  s_a8175f1d6d8554::t_db2886506532b6 20-26,34-35
+crates/engine/src/cmd/tools/actions.rs
+  s_a8175f1d6d8554::t_faca7fee8cacc3 488
+crates/engine/src/cmd/tools/tests.rs
+  s_a8175f1d6d8554::t_585cddc0820ae0 1610-1614,1616,1619-1620,1646,1652-1661
+crates/engine/src/session.rs
+  s_a8175f1d6d8554::t_e501ad2328986c 152-153
+crates/engine/src/session/documents.rs
+  s_a8175f1d6d8554::t_a152b9ea913cc2 288
+crates/engine/src/session/lifecycle.rs
+  s_a8175f1d6d8554::t_94f6ccf37ab772 134
+crates/engine/src/session/snapshot.rs
+  s_a8175f1d6d8554::t_d690c17fb3bb8f 116,300-303
+crates/engine/src/tests.rs
+  s_a8175f1d6d8554::t_185c58ef894599 1127-1284,2696-2729,4755-4758,6162-6177,7970-8009,10607,10609,10615-10621,10979-10990,11802-11844
+crates/engine/src/tests/find_apostrophes.rs
+  s_a8175f1d6d8554::t_de46363844bcdc 95-182
+crates/formats/src/tests.rs
+  s_a8175f1d6d8554::t_9b6e2960093295 1261-1273
+crates/layout/src/ctx.rs
+  s_a8175f1d6d8554::t_4a829ded92452f 26,293,297,591
+crates/layout/src/display/lines.rs
+  s_a8175f1d6d8554::t_10bd072e164595 753-754,760
+crates/layout/src/flow.rs
+  s_a8175f1d6d8554::t_10094ffcc58c50 715,718,961-963,966-971,1177
+crates/layout/src/hit.rs
+  s_a8175f1d6d8554::t_4bd76cbf1531bd 991-996,1003
+crates/layout/src/lib.rs
+  s_a8175f1d6d8554::t_610f1744a3de61 306,308-311
+crates/layout/src/page.rs
+  s_a8175f1d6d8554::t_f8cc5a2431deb7 68-71,310,317-335,372
+crates/layout/src/para.rs
+  s_a8175f1d6d8554::t_561db40fb18f76 217-218,224-225
+crates/layout/src/pass.rs
+  s_a8175f1d6d8554::t_35849f3b6aae74 82,228,461,666,668,685,688-693,703
+crates/layout/src/styleref.rs
+  s_a8175f1d6d8554::t_6a03f89591ad36 172,188,191,193
+crates/layout/src/table.rs
+  s_a8175f1d6d8554::t_bc92616bdb2737 13,434-439,486-493,502-508,1530
+crates/layout/src/tests.rs
+  s_a8175f1d6d8554::t_9baf7e50b895c2 663-687,3765-3828,14724-14752,17920-17982
+crates/pdf/src/export.rs
+  s_a8175f1d6d8554::t_cb76d227ecf794 107
+crates/pdf/src/exporter.rs
+  s_a8175f1d6d8554::t_c692ef22e49235 38-39,150,227,258-259,335,343-348
+crates/pdf/src/tags.rs
+  s_a8175f1d6d8554::t_d790839af20d17 35,39-41
+crates/pdf/src/tests.rs
+  s_a8175f1d6d8554::t_a22fa9b1480f21 1353-1450,1946
+crates/ui-egui/Cargo.toml
+  s_a8175f1d6d8554::t_8549f5cac0f847 19,79
+crates/ui-egui/icons/painter-fill.svg
+  s_a8175f1d6d8554::t_560368756a4539 1-3
+crates/ui-egui/src/app.rs
+  s_a8175f1d6d8554::t_31dbe77eaa4647 110
+crates/ui-egui/src/app/command_board.rs
+  s_a8175f1d6d8554::t_7b40b32f6140d7 150-155,192-196
+crates/ui-egui/src/app/commands.rs
+  s_a8175f1d6d8554::t_a3676d89a06223 687
+crates/ui-egui/src/app/frame.rs
+  s_a8175f1d6d8554::t_c91be491c82c30 90-92,96-113,116-117
+crates/ui-egui/src/backstage.rs
+  s_a8175f1d6d8554::t_4b97c073c0f037 253-254,258-267
+crates/ui-egui/src/backstage/tests.rs
+  s_a8175f1d6d8554::t_d06ebb994f7dce 751,761-763
+crates/ui-egui/src/canvas.rs
+  s_a8175f1d6d8554::t_b07b62f7d89cd1 719-727,729
+crates/ui-egui/src/canvas/caret.rs
+  s_a8175f1d6d8554::t_cb71478f6bc893 149-151,190,217
+crates/ui-egui/src/canvas/reading_metrics.rs
+  s_a8175f1d6d8554::t_0be32701ae1e7b 59,72-84
+crates/ui-egui/src/canvas/tests.rs
+  s_a8175f1d6d8554::t_7e31da4f0d0ab0 256-297,2487-2546
+crates/ui-egui/src/caret_glide.rs
+  s_a8175f1d6d8554::t_78b38ae5a18ca5 12-13,218-219
+crates/ui-egui/src/caret_glide/tests.rs
+  s_a8175f1d6d8554::t_fae1f0d829709d 145,147,151-152,155-156,166,170-171,205,210-213
+crates/ui-egui/src/chrome.rs
+  s_a8175f1d6d8554::t_0e7eeeca3966a4 21-23,30-32,253-274,283-286
+crates/ui-egui/src/chrome/search.rs
+  s_a8175f1d6d8554::t_b6de51bb7b767a 3-4,11,18-42,55-59,83-85,89-90,101-102,108,110,117-130
+crates/ui-egui/src/chrome/status_bar.rs
+  s_a8175f1d6d8554::t_a5f5753b8fe1b7 124,127,130
+crates/ui-egui/src/chrome/tests.rs
+  s_a8175f1d6d8554::t_cb18df4f902cb9 252-282,1160-1194
+crates/ui-egui/src/chrome/title_bar.rs
+  s_a8175f1d6d8554::t_12a39e00376196 170-173,175,177-178,186,207-211,230-237
+crates/ui-egui/src/colors.rs
+  s_a8175f1d6d8554::t_52f3545736a06c 20,22-23,244-258,260,262-264,266-273,275-304,309-313,348-350,379,381,390-409,441,471,478,480,486-487,494-497,517,522-523,526,530-531,534,539,569,571,577,587-589,594-595,599-600,620-621,624,627-628,705-721,739,748-755,882-939
+crates/ui-egui/src/dialogs.rs
+  s_a8175f1d6d8554::t_56792ce257c650 42-48
+crates/ui-egui/src/dialogs/customize_keyboard.rs
+  s_a8175f1d6d8554::t_9b3d7da7156525 8,12,53-99,105-107,301-349
+crates/ui-egui/src/dialogs/dialogs_bullet.rs
+  s_a8175f1d6d8554::t_1143e1a5c8910b 9,11,22,185,213-214,222,224-227
+crates/ui-egui/src/dialogs/dialogs_insert/columns.rs
+  s_a8175f1d6d8554::t_2c6efcb257b796 7,11,19,108-115,117
+crates/ui-egui/src/dialogs/dialogs_insert/symbol.rs
+  s_a8175f1d6d8554::t_7f369099b4f646 6-7,11,15,18,24,41-46,557,625-626,633-639,649,651,656-657,659,673-674,706-707
+crates/ui-egui/src/dialogs/dialogs_insert/tests.rs
+  s_a8175f1d6d8554::t_74a1da99cc3ddb 141-177
+crates/ui-egui/src/dialogs/dialogs_layout.rs
+  s_a8175f1d6d8554::t_7783f182a7ae67 18,95,97-108,111,131-134,146-147,168-177
+crates/ui-egui/src/dialogs/dialogs_layout/page.rs
+  s_a8175f1d6d8554::t_8b2f1367f5e587 17,303-316,318
+crates/ui-egui/src/dialogs/dialogs_layout/print.rs
+  s_a8175f1d6d8554::t_b1728bc13066fe 15,75,77-80,207,209,221-224,228-231
+crates/ui-egui/src/dialogs/dialogs_layout/table.rs
+  s_a8175f1d6d8554::t_d3fe30378b9f44 18,99
+crates/ui-egui/src/dialogs/dialogs_layout/text.rs
+  s_a8175f1d6d8554::t_07bccafa7fe12c 21,108-115,449-450
+crates/ui-egui/src/dialogs/dialogs_lists.rs
+  s_a8175f1d6d8554::t_e81b494d0b8c6f 25,285,602,832-837,845,855,872-906
+crates/ui-egui/src/dialogs/dialogs_para.rs
+  s_a8175f1d6d8554::t_97d1497f4ff99e 9,17,29,64-80,93-94,96-104,511,521,570,575
+crates/ui-egui/src/dialogs/dialogs_refs/caption.rs
+  s_a8175f1d6d8554::t_268b5bf80f7ae1 119-127
+crates/ui-egui/src/dialogs/dialogs_refs/cross_ref.rs
+  s_a8175f1d6d8554::t_a54da616ff88a4 4,160
+crates/ui-egui/src/dialogs/dialogs_refs/index.rs
+  s_a8175f1d6d8554::t_dc748bec1e5c66 23,107-113,115,118-121
+crates/ui-egui/src/dialogs/dialogs_refs/tests.rs
+  s_a8175f1d6d8554::t_5606f085b0168c 108-130
+crates/ui-egui/src/dialogs/dialogs_ribbon.rs
+  s_a8175f1d6d8554::t_625d5caf74179e 23,28,55-56,149-150,152,225,227,266,316,318,410
+crates/ui-egui/src/dialogs/dialogs_smart_art.rs
+  s_a8175f1d6d8554::t_0e8eaf818cafda 324
+crates/ui-egui/src/dialogs/dialogs_templates.rs
+  s_a8175f1d6d8554::t_98dc36c3f5f593 6,9,11,13-14,20,30-38,251-279,281-284,287-303,308,312-313,327-331
+crates/ui-egui/src/dialogs/dialogs_view.rs
+  s_a8175f1d6d8554::t_13185961f240c5 25-30,40-41,43,45-47,52-73,101,105-106,110-111,116,126,129,152,155
+crates/ui-egui/src/dialogs/enclose.rs
+  s_a8175f1d6d8554::t_5d3c5f556d6a97 7,10,20,84,90-100,102,104
+crates/ui-egui/src/dialogs/forms.rs
+  s_a8175f1d6d8554::t_1b24df415ec1c9 22,52-59,61,245-259,277-280,283-286,457-459
+crates/ui-egui/src/dialogs/host.rs
+  s_a8175f1d6d8554::t_7808919e6cfa0c 10,12,421-437
+crates/ui-egui/src/dialogs/mailings.rs
+  s_a8175f1d6d8554::t_20c740125ceb4d 25,379,397,533-535,539-542
+crates/ui-egui/src/dialogs/merge_dialogs.rs
+  s_a8175f1d6d8554::t_50bfb89061137b 18,118,212,264-269,349,352-354,358,360-361
+crates/ui-egui/src/dialogs/paste_special.rs
+  s_a8175f1d6d8554::t_c45a882b081145 11,72-80
+crates/ui-egui/src/dialogs/search_commands.rs
+  s_a8175f1d6d8554::t_502e1b224766c7 19-21,33,55-59,64
+crates/ui-egui/src/dialogs/simple_forms.rs
+  s_a8175f1d6d8554::t_23d49329cdf407 194,198
+crates/ui-egui/src/dialogs/styles.rs
+  s_a8175f1d6d8554::t_d99b9bc986da04 11,97,102-105,109,190
+crates/ui-egui/src/dialogs/tests.rs
+  s_a8175f1d6d8554::t_0e78b7a15e4ece 1895-1969,2361-2611
+crates/ui-egui/src/documents.rs
+  s_a8175f1d6d8554::t_7999557fc39ae1 85
+crates/ui-egui/src/equation_tab.rs
+  s_a8175f1d6d8554::t_7498147a3014a7 24,47-48,158-161,163,165,229,232-233,236,395-409
+crates/ui-egui/src/icons.rs
+  s_a8175f1d6d8554::t_dedf49a3f638cf 350-356
+crates/ui-egui/src/lib.rs
+  s_a8175f1d6d8554::t_a675a8f91dc0a2 410-411
+crates/ui-egui/src/mini_toolbar.rs
+  s_a8175f1d6d8554::t_f1d7de6f07f4cd 158,235-236,239-240,254-260
+crates/ui-egui/src/mini_toolbar/tests.rs
+  s_a8175f1d6d8554::t_e34771f5a1c3ab 851-981
+crates/ui-egui/src/options.rs
+  s_a8175f1d6d8554::t_4ec72fd7b1de85 12,132-133,204,363,381-382,411,451-455,470-471,475,496,529,587-588,707-715,730,775-824,914-915
+crates/ui-egui/src/options/tests.rs
+  s_a8175f1d6d8554::t_92fd130ed377f6 457-574
+crates/ui-egui/src/panes/side.rs
+  s_a8175f1d6d8554::t_348078fc5db7cc 5,72,125,127,130-132,139-144
+crates/ui-egui/src/panes/tests.rs
+  s_a8175f1d6d8554::t_31c58915469254 301-357
+crates/ui-egui/src/previews.rs
+  s_a8175f1d6d8554::t_ba23f654077694 13-16,36,115,128-143,187,194-195,202-217,241,243,266-282,285-306
+crates/ui-egui/src/previews/tests.rs
+  s_a8175f1d6d8554::t_87689f4489f7d4 56-75
+crates/ui-egui/src/ribbon/charts.rs
+  s_a8175f1d6d8554::t_6fe16ec6bcb53c 3,9,62-77,79
+crates/ui-egui/src/ribbon/common.rs
+  s_a8175f1d6d8554::t_617768dcbeb1d0 6,9,59-70,105-119,121
+crates/ui-egui/src/ribbon/galleries.rs
+  s_a8175f1d6d8554::t_8ef88ba5b96178 150
+crates/ui-egui/src/ribbon/home.rs
+  s_a8175f1d6d8554::t_b153aa7eac9409 142-158,162,205-206
+crates/ui-egui/src/ribbon/language.rs
+  s_a8175f1d6d8554::t_2767c74db76904 386
+crates/ui-egui/src/ribbon/tests.rs
+  s_a8175f1d6d8554::t_4606ad14a67312 395-410,1392-1417
+crates/ui-egui/src/ribbon/view.rs
+  s_a8175f1d6d8554::t_fba26280442241 11,20-34,36-45,84-88,90-93,95-116
+crates/ui-egui/src/widgets/font_box.rs
+  s_a8175f1d6d8554::t_103618986b470b 3,44-53,56-58
+crates/ui-egui/src/window_ui.rs
+  s_a8175f1d6d8554::t_de72ae8a177ab3 153
+crates/validate/src/lib.rs
+  s_a8175f1d6d8554::t_6a5900dc1e7e41 925-928
+crates/validate/tests/it/validate.rs
+  s_a8175f1d6d8554::t_13e1cefa6afa37 506-528
+docs/adr/0001-hidden-root-window.md
+  s_a8175f1d6d8554::t_9048f5280a71e6 1,6-14,21-22
+docs/plans/multi-window-close.md
+  s_a8175f1d6d8554::t_655f25fdf8c7c3 3,6,8-14,19,21-22,24,30,36,44-46
+docs/roadmap.md
+  s_a8175f1d6d8554::t_e61173e1c89074 5,11-28,45-51,71-72,84-85
+docs/target-app-parity.md
+  s_a8175f1d6d8554::t_7578f69f373b88 3,14,18-32,50,61,63-82,85,96-98,105-107,113-124,127,137-139,142-145,148-150,152,154,165,168-170,172,176,197-212,231-236,339-340
+docs/typing-parity.md
+  s_a8175f1d6d8554::t_3017711a908bfe 3,32-34,628
+packaging/macos/nightly.sh
+  s_a8175f1d6d8554::t_2c10089e8f53db 36,40-41
+packaging/macos/nightly_sign_tests.py
+  s_a8175f1d6d8554::t_0bf69e9afbc69e 4-5,30-31,188-231,459-492
+packaging/nightly-release-tests.py
+  s_a8175f1d6d8554::t_1e21b176286536 2,41-83,133-138,150-151,194,227-229,247-252,258-261,288-330,367,371,377,396-397,752,799,827,832,836-841
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "83d64156c6d1c218e790bdf7622d622db114d203",
+  "prompts": {},
+  "sessions": {
+    "s_a8175f1d6d8554": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_a8175f1d6d8554",
+        "model": "unknown"
+      },
+      "human_author": "myaiplugins <info@myaiplugins.com>"
+    }
+  }
+}
